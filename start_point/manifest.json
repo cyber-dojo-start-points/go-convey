@@ -1,14 +1,14 @@
 {
-  "display_name": "Go 1.27.4, convey 1.8.1",
+  "display_name": "Go 1.27.5, convey 1.8.1",
   "language": [
     "Go",
-    "1.27.4"
+    "1.27.5"
   ],
   "test_framework": [
     "convey",
     "1.8.1"
   ],
-  "image_name": "ghcr.io/cyber-dojo-languages/go_convey:eca1e09@sha256:411dd701a9e35ec247c8e631a6d8c48803b6a0f711054a47c1c3fe566ae8b884",
+  "image_name": "ghcr.io/cyber-dojo-languages/go_convey:0805c97@sha256:fba8c106a787ee6601449ff0f5992c9e105403c4a7368efcdb901af2be09b63e",
   "visible_filenames": [
     "hiker_test.go",
     "hiker.go",
